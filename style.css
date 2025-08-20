@@ -115,6 +115,11 @@ footer {
     margin-top: 60px;
 }
 
+footer svg{
+    width: 70px;
+    height: 70px;
+}
+
 /* Responsive */
 @media (max-width: 600px) {
     header img {
